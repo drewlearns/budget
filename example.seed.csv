@@ -1,0 +1,42 @@
+BILLER,FREQUENCY,DUE_DATE,PAYMENT_AMOUNT,NOTES,PAYOFF_AMOUNT,PAY_90_PERCENT_OFF
+BILLER_001,monthly,2,"-$3,654.14",,,
+BILLER_002,monthly,10,"-$1,118.26",,,
+BILLER_003,monthly,4,-$502.20,,,
+BILLER_004,monthly,14,-$419.73,,,
+BILLER_005,monthly,16,-$243.20,,"$7,497.67","$7,536.97"
+BILLER_006,monthly,15,-$213.34,,,
+BILLER_007,monthly,8,-$193.86,,,
+BILLER_008,monthly,14,-$262.65,,,
+BILLER_009,monthly,23,-$217.32,,,
+BILLER_010,monthly,28,-$202.72,,,
+BILLER_011,annually,2025-08-21,-$136.09,,,
+BILLER_012,monthly,8,-$197.59,,,
+BILLER_013,monthly,21,-$174.93,,,
+BILLER_014,monthly,16,-$118.61,,,
+BILLER_015,monthly,13,-$113.52,,,
+BILLER_016,monthly,18,-$111.10,,"$4,029.60","$3,671.89"
+BILLER_017,monthly,15,-$113.85,,-$383.60,-$511.68
+BILLER_018,monthly,21,-$126.04,,,
+BILLER_019,monthly,24,-$110.17,,,
+BILLER_020,monthly,26,-$89.56,,,
+BILLER_021,monthly,25,-$95.03,,,
+BILLER_022,billed every 3 months,2025-09-07,-$73.78,,,
+BILLER_023,biweekly (every 2 weeks),2025-12-15,-$71.69,,,
+BILLER_024,monthly,9,-$65.32,,,
+BILLER_025,monthly,15,-$67.48,,"$2,480.40","$1,561.10"
+BILLER_026,monthly,13,-$73.67,,,
+BILLER_027,monthly,1,-$49.29,,$976.54,"$1,234.09"
+BILLER_028,monthly,25,-$55.39,,,
+BILLER_029,monthly,7,-$56.50,,"$1,040.17",$984.90
+BILLER_030,monthly,9,-$41.69,,,
+BILLER_031,monthly,24,-$52.69,,,
+BILLER_032,monthly,1,-$40.93,,,
+BILLER_033,monthly,12,-$29.06,,,
+BILLER_034,monthly,8,-$32.91,,,
+BILLER_035,monthly,24,-$32.55,,,
+BILLER_036,monthly,11,-$17.31,,,
+BILLER_037,monthly,19,-$6.27,,,
+BILLER_038,monthly,17,-$3.99,,,
+BILLER_039,monthly,8,$0.00,,,
+BILLER_040,biweekly (every 2 weeks),2025-10-02,"$4,586.89",,,
+BILLER_041,biweekly (every 2 weeks),2025-10-03,"$4,550.02",,,
